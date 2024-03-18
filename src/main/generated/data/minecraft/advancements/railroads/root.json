@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "got_ballast": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:ballast"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "railroads:textures/block/ballast.png",
+    "description": {
+      "text": "Craft some Ballast"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:ballast"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Laying the Groundwork"
+    }
+  },
+  "requirements": [
+    [
+      "got_ballast"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

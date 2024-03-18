@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/root",
+  "criteria": {
+    "got_copper_rails": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:copper_rail"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft Copper Rails"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:copper_rail"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Copper Connections"
+    }
+  },
+  "requirements": [
+    [
+      "got_copper_rails"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

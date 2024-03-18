@@ -14,5 +14,7 @@ public class ImprovedRailroadsDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModRecipeProvider::new);
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModLootTableProvider::new);
+
+		pack.addProvider(AdvancementProvider::new);
 	}
 }

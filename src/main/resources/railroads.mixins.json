@@ -5,7 +5,8 @@
 	"mixins": [
       	"MinecartEntityMixin",
 		"FurnaceMinecartEntityMixin",
-		"CraftingTableScreenHandlerMixin"
+		"CraftingTableScreenHandlerMixin",
+		"AbstractMinecartEntityMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

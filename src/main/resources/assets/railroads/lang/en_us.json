@@ -24,5 +24,6 @@
   "block.railroads.note_block_rail": "Note Block Rail",
   "block.railroads.tieless_rail": "Tieless Rail",
   "block.railroads.copper_tieless_rail": "Copper Tieless Rail",
-  "block.railroads.wooden_tieless_rail": "Wooden Tieless Rail"
+  "block.railroads.wooden_tieless_rail": "Wooden Tieless Rail",
+  "block.railroads.powered_copper_rail": "Copper Powered Rail"
 }

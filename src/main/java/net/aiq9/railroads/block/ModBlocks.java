@@ -57,6 +57,11 @@ public class ModBlocks {
             new RailBlock(FabricBlockSettings.copyOf(Blocks.RAIL).sounds(BlockSoundGroup.COPPER)));
     public static final Block COPPER_TIELESS_RAIL = registerBlock("copper_tieless_rail",
             new RailBlock(FabricBlockSettings.copyOf(Blocks.RAIL).sounds(BlockSoundGroup.COPPER)));
+    public static final Block COPPER_POWERED_RAIL = registerBlock("powered_copper_rail",
+            new PoweredCopperRailBlock(FabricBlockSettings.copyOf(Blocks.RAIL).sounds(BlockSoundGroup.COPPER)));
+
+    public static final Block RAIL_STOP = registerBlock("rail_stop",
+            new RailStopBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque()));
 
 
     //DO NOT PUT IN ITEMGROUP

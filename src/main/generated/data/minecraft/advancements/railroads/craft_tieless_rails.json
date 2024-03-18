@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/craft_iron_rails",
+  "criteria": {
+    "got_tieless_rails": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:tieless_rail"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft Tieless (Iron) Rails"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:tieless_rail"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Nothing's Tying Me to You"
+    }
+  },
+  "requirements": [
+    [
+      "got_tieless_rails"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -41,15 +41,15 @@ public class ModModelProvider extends FabricModelProvider {
           registerStraightRail can be tricked into working by extending PoweredRailBlock and setting POWERED to false.
          */
 
-        //blockStateModelGenerator.registerStraightRail(ModBlocks.INTERSECTION_RAIL);
         blockStateModelGenerator.registerStraightRail(ModBlocks.NOTE_BLOCK_RAIL);
+        blockStateModelGenerator.registerTurnableRail(ModBlocks.TIELESS_RAIL);
 
         blockStateModelGenerator.registerTurnableRail(ModBlocks.WOODEN_RAIL);
-        blockStateModelGenerator.registerTurnableRail(ModBlocks.COPPER_RAIL);
-
-        blockStateModelGenerator.registerTurnableRail(ModBlocks.TIELESS_RAIL);
         blockStateModelGenerator.registerTurnableRail(ModBlocks.WOODEN_TIELESS_RAIL);
+
+        blockStateModelGenerator.registerTurnableRail(ModBlocks.COPPER_RAIL);
         blockStateModelGenerator.registerTurnableRail(ModBlocks.COPPER_TIELESS_RAIL);
+
     }
 
     //generates item models

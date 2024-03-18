@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/root",
+  "criteria": {
+    "got_iron_rails": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rail"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft (Iron) Rails"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:rail"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Lay the Iron Road"
+    }
+  },
+  "requirements": [
+    [
+      "got_iron_rails"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

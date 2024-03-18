@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/root",
+  "criteria": {
+    "got_wooden_rails": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:wooden_rail"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft Wooden Rails"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:wooden_rail"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Make Tracks"
+    }
+  },
+  "requirements": [
+    [
+      "got_wooden_rails"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

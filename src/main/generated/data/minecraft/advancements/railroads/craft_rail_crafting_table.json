@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/root",
+  "criteria": {
+    "got_rail_crafting_table": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:rail_crafting_table"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft Rail Crafting Table"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:rail_crafting_table"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Get This Minecart Rolling"
+    }
+  },
+  "requirements": [
+    [
+      "got_rail_crafting_table"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

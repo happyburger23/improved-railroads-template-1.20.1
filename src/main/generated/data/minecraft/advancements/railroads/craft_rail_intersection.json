@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/craft_iron_rails",
+  "criteria": {
+    "got_rail_intersection": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:intersection_rail"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft Intersection Rail"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:intersection_rail"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Crossed Lines"
+    }
+  },
+  "requirements": [
+    [
+      "got_rail_intersection"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

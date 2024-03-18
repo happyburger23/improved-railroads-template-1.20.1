@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:railroads/craft_iron_rails",
+  "criteria": {
+    "got_note_block_rails": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "railroads:note_block_rail"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "text": "Craft Note Block Rails"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "railroads:note_block_rail"
+    },
+    "show_toast": true,
+    "title": {
+      "text": "Musical Minecarts"
+    }
+  },
+  "requirements": [
+    [
+      "got_note_block_rails"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

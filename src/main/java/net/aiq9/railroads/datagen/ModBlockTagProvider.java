@@ -37,7 +37,8 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.COPPER_RAIL)
                 .add(ModBlocks.INTERSECTION_RAIL)
                 .add(ModBlocks.TIELESS_RAIL)
-                .add(ModBlocks.COPPER_TIELESS_RAIL);
+                .add(ModBlocks.COPPER_TIELESS_RAIL)
+                .add(ModBlocks.COPPER_POWERED_RAIL);
 
         getOrCreateTagBuilder(BlockTags.AXE_MINEABLE)
                 .add(ModBlocks.WOODEN_RAIL)
@@ -48,12 +49,15 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.BALLAST_BLOCK);
 
         getOrCreateTagBuilder(BlockTags.RAILS)
-                .add(ModBlocks.WOODEN_RAIL)
-                .add(ModBlocks.COPPER_RAIL)
                 .add(ModBlocks.NOTE_BLOCK_RAIL)
                 .add(ModBlocks.INTERSECTION_RAIL)
                 .add(ModBlocks.TIELESS_RAIL)
+
+                .add(ModBlocks.WOODEN_RAIL)
                 .add(ModBlocks.WOODEN_TIELESS_RAIL)
-                .add(ModBlocks.COPPER_TIELESS_RAIL);
+
+                .add(ModBlocks.COPPER_RAIL)
+                .add(ModBlocks.COPPER_TIELESS_RAIL)
+                .add(ModBlocks.COPPER_POWERED_RAIL);
     }
 }

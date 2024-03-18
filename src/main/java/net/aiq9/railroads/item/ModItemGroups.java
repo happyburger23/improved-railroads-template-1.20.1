@@ -23,6 +23,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.PETROLEUM_ORE);
                         entries.add(ModBlocks.RAIL_CRAFTING_TABLE);
                         entries.add(ModBlocks.MINECART_CRAFTING_TABLE);
+                        entries.add(ModBlocks.RAIL_STOP);
 
                         entries.add(ModBlocks.INTERSECTION_RAIL);
                         entries.add(ModBlocks.TIELESS_RAIL);
@@ -33,7 +34,7 @@ public class ModItemGroups {
 
                         entries.add(ModBlocks.COPPER_RAIL);
                         entries.add(ModBlocks.COPPER_TIELESS_RAIL);
-
+                        entries.add(ModBlocks.COPPER_POWERED_RAIL);
 
                         entries.add(ModItems.METAL_DETECTOR);
                         entries.add(ModItems.COUPLER);
